@@ -25,22 +25,6 @@
 
 ---
 
-## Visual Walkthrough
-
-> Drop captured screenshots/GIFs into `docs/images/` using the paths below to populate this walkthrough directly on GitHub.
-
-| Command Center & Live 6-Stage Agent Strip | India Market Map & Ranked Prospects |
-|---|---|
-| `docs/images/command_center.png` | `docs/images/market_map.png` |
-| ![SingTech Command Center](docs/images/command_center.png) | ![India Market Map](docs/images/market_map.png) |
-
-| CRM Farming Account View | Interactive Demo Walkthrough (GIF) |
-|---|---|
-| `docs/images/farming_view.png` | `docs/images/demo.gif` |
-| ![CRM Farming View](docs/images/farming_view.png) | ![SingTech Demo GIF](docs/images/demo.gif) |
-
----
-
 ## Architecture (6-Stage Hybrid Pipeline)
 
 ```mermaid
